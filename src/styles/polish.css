@@ -1,0 +1,135 @@
+/* ============================================================
+   Final polish — brighter film treatment, compact case study
+   ============================================================ */
+
+/* The new showreel is much brighter than the old frame, so the veil
+   carries more of the contrast work while the key light stays visible. */
+.hero .hero__film {
+  filter: saturate(1.03) contrast(1.05) brightness(0.88);
+}
+
+.hero .hero__veil {
+  background:
+    linear-gradient(90deg, rgba(5, 7, 11, 0.82) 0%, rgba(5, 7, 11, 0.55) 32%, rgba(5, 7, 11, 0.08) 58%, rgba(5, 7, 11, 0.42) 86%, rgba(5, 7, 11, 0.66) 100%),
+    linear-gradient(180deg, rgba(5, 7, 11, 0.9) 0%, rgba(5, 7, 11, 0.62) 18%, rgba(5, 7, 11, 0.08) 34%, rgba(5, 7, 11, 0.02) 52%, rgba(5, 7, 11, 0.82) 72%, rgba(5, 7, 11, 0.98) 86%, rgba(5, 7, 11, 1) 100%);
+}
+
+/* Case study — tighter typographic and vertical rhythm */
+.case__hero {
+  padding-bottom: clamp(36px, 3.6vw, 58px);
+}
+
+.case__topline {
+  margin-bottom: clamp(18px, 2.2vw, 36px);
+}
+
+.case__heading {
+  margin-bottom: clamp(18px, 2vw, 30px);
+}
+
+.case__meta {
+  margin-bottom: clamp(10px, 1.1vw, 16px);
+}
+
+.case__display {
+  margin: 6px 0 10px;
+  font-size: clamp(58px, 8.4vw, 148px);
+  line-height: 0.82;
+}
+
+.case__title {
+  font-size: clamp(28px, 3.4vw, 52px);
+}
+
+/* Lead film now occupies the old cover slot at the top of the case study */
+.case__video--lead {
+  margin: 0 0 clamp(26px, 2.6vw, 42px);
+}
+
+.case__video--lead .case__video-frame {
+  max-width: 1240px;
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.case__video--lead .case__video-frame video {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+.case__intro-grid {
+  margin-top: 0;
+  gap: clamp(28px, 4vw, 76px);
+}
+
+.case__lead {
+  font-size: clamp(20px, 1.9vw, 30px);
+  line-height: 1.5;
+}
+
+.case__section {
+  padding-block: clamp(44px, 4.6vw, 82px);
+}
+
+.case__section-head {
+  margin-bottom: clamp(24px, 2.6vw, 42px);
+}
+
+.case__section-en {
+  font-size: clamp(48px, 6vw, 96px);
+}
+
+.case__section-cn {
+  font-size: clamp(18px, 1.7vw, 26px);
+}
+
+.case__approach li {
+  padding: clamp(18px, 1.8vw, 28px);
+}
+
+.case__step {
+  margin-bottom: clamp(18px, 2vw, 30px);
+}
+
+.case__next {
+  padding-block: clamp(48px, 5vw, 88px);
+}
+
+.case__next-media {
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 900px) {
+  .case__display {
+    margin-top: 6px;
+    font-size: clamp(44px, 13.5vw, 72px);
+  }
+
+  .case__title {
+    font-size: clamp(28px, 7.8vw, 40px);
+  }
+
+  .case__section {
+    padding-block: clamp(36px, 9vw, 52px);
+  }
+
+  .case__section-en {
+    font-size: clamp(44px, 12.8vw, 68px);
+  }
+
+  .case__section-head {
+    margin-bottom: clamp(22px, 5.5vw, 32px);
+  }
+
+  .case__intro-grid {
+    gap: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero__film {
+    filter: saturate(1.02) contrast(1.03) brightness(0.88);
+  }
+}
